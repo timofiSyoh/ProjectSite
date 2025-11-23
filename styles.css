@@ -1,0 +1,35 @@
+:root{--card-border:#cfcfcf}
+body{background:#fff}
+
+/* CARD */
+.form-card{max-width:1100px;border:1px solid var(--card-border);box-shadow:0 2px 0 rgba(0,0,0,.04);padding:28px;border-radius:10px}
+.card-body{padding:1.6rem}
+
+/* TITLES */
+.section-title{font-size:1.4rem;font-weight:600;text-align:center;margin-bottom:20px;color:#4f4f4f}
+.display-4{font-weight:600}
+
+/* INPUTS */
+.form-control,.form-select,textarea{background:#eef0f2;border-radius:10px !important;border:1px solid #d6d6d6;height:56px !important;font-size:1rem;padding:12px}
+textarea.form-control{min-height:140px !important;height:auto !important}
+input::placeholder,textarea::placeholder{color:#8a8f94}
+.input-group-text{border-radius:10px 0 0 10px !important}
+
+/* FILE BUTTON & GEO BUTTON */
+.btn-light{border:1px solid #d0d0d0;border-radius:10px !important}
+.position-absolute.end-0.top-0{transform:translateY(10%) translateX(-6%)}
+
+/* INVALID TOOLTIP */
+.invalid-tooltip{display:block;position:relative;transform:none;margin-top:.35rem;background:#f8d7da;border:1px solid #f5c2c7;color:#842029;padding:.35rem .6rem;border-radius:6px;font-size:.9rem;width:100%}
+
+/* NAVBAR SPACING */
+.navbar-nav .nav-link{font-size:1.1rem;padding:6px 14px !important}
+.navbar-nav{gap:26px}
+
+/* RESPONSIVE */
+@media(min-width:992px){.form-card .row{align-items:start}}
+@media(max-width:767.98px){
+  .display-4{font-size:2.2rem;text-align:center}
+  .form-card{padding:18px}
+  .form-control,.form-select{height:52px !important}
+}
